@@ -39,7 +39,7 @@ That's how it can use graphics cards macOS has no drivers for.
 
 - AirDrop, Handoff, Sidecar and other features that need Apple's wireless hardware
 - Apple Intelligence, and apps made only for Apple's own chips
-- Some protected video in Safari, which shows up black. Other browsers play it
+- Netflix and possibly other protected video in Safari. Use Chrome instead, and if the picture is black, turn off graphics acceleration in Chrome's settings
 - macOS versions after Tahoe, the last one for Intel Macs
 
 ## Tested hardware
