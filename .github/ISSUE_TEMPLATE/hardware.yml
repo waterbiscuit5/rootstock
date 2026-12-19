@@ -1,0 +1,32 @@
+name: Test Rootstock on my PC
+description: Tell me what's in your PC for a chance to test Rootstock early.
+title: "[Hardware] "
+labels: ["hardware"]
+body:
+  - type: markdown
+    attributes:
+      value: This page is public, so please leave out your email and anything else private.
+  - type: input
+    id: gpu
+    attributes: {label: Graphics card, placeholder: GeForce RTX 3060}
+    validations: {required: true}
+  - type: input
+    id: cpu
+    attributes: {label: Processor, placeholder: Ryzen 5 5600G}
+    validations: {required: true}
+  - type: input
+    id: ram
+    attributes: {label: Memory, placeholder: 16 GB}
+    validations: {required: true}
+  - type: dropdown
+    id: drive
+    attributes:
+      label: Do you have a spare SSD you could erase for this?
+      options: ["Yes, NVMe", "Yes, SATA", "No"]
+    validations: {required: true}
+  - type: input
+    id: monitors
+    attributes: {label: Monitors, placeholder: "1080p 144 Hz and 1440p 60 Hz"}
+  - type: textarea
+    id: notes
+    attributes: {label: "Anything else?"}
